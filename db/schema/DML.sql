@@ -1,0 +1,4 @@
+SELECT * FROM viajes;
+INSERT 
+UPDATE 
+DELETE
